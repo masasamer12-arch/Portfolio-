@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta charset="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masa Mahmoud | Frontend Developer</title>
+  <link rel="stylesheet" href="portfolio.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR — floating pill ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="#home" class="logo">Masa<span>.</span></a>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <a href="#contact" class="nav-cta desktop-cta">Hire Me</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars" id="menuIcon"></i>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="anim-up">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Available for opportunities
+        </div>
+        <h1>Masa<br/><span class="text-gradient">Mahmoud</span></h1>
+        <div class="subtitle">
+          <span class="line">Frontend Developer</span>
+          <span class="line">CS Student @ <strong>AAUP</strong></span>
+        </div>
+        <p class="desc">Crafting clean, responsive, and interactive web experiences. Passionate about turning ideas into pixel-perfect digital products.</p>
+        <div class="hero-ctas">
+          <a href="#" class="btn-primary-solid">
+            <i class="fa-solid fa-arrow-down"></i> Download CV
+          </a>
+          <a href="#contact" class="btn-ghost">
+            <i class="fa-regular fa-envelope"></i> Let's Talk
+          </a>
+        </div>
+        <div class="hero-socials">
+          <span class="label">Follow</span>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual anim-up" style="transition-delay:0.15s">
+        <div class="avatar-box">
+          <div class="float-1"></div>
+          <div class="float-2"></div>
+          <div class="inner" style="overflow:hidden;">
+            <img src="Img/about.jpg" alt="Masa Mahmoud" style="width:100%; height:100%; object-fit:cover;" />
+            <span class="tag">Frontend Dev</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="anim-up">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">A bit about who I am</h2>
+        <p class="section-desc">I'm a Computer Science student at the Arab American University who loves building things for the web.</p>
+      </div>
+      <div class="about-layout">
+        <div class="about-image-card anim-left">
+          <div class="deco-dot"></div>
+          <div class="deco-dot"></div>
+          <div class="deco-dot"></div>
+          <div class="deco-dot"></div>
+          <div style="width:100%; height:220px; border-radius:8px; overflow:hidden; margin-bottom:12px;">
+            <img src="Img/laptop.jpg" alt="My Workspace" style="width:100%; height:100%; object-fit:cover;" />
+          </div>
+          <h4>My Workspace</h4>
+          <p>Where the magic happens</p>
+          <div class="accent-line"></div>
+        </div>
+        <div class="about-text anim-right">
+          <h3>Frontend Developer &amp; CS Student</h3>
+          <p>Hi! I'm Masa, a frontend developer and Computer Science student at the Arab American University (AAUP). I love building clean, responsive, and interactive web experiences that make a real difference.</p>
+          <p class="bottom-para">I believe great design isn't just about looks &mdash; it's about creating seamless experiences that make users feel confident and comfortable. I'm always eager to learn and push my skills further.</p>
+          <div class="info-rows">
+            <div class="info-row">
+              <span class="row-label"><i class="fa-solid fa-user"></i> Name</span>
+              <span class="row-value">Masa Mahmoud</span>
+            </div>
+            <div class="info-row">
+              <span class="row-label"><i class="fa-solid fa-location-dot"></i> Location</span>
+              <span class="row-value">Jenin, Palestine</span>
+            </div>
+            <div class="info-row">
+              <span class="row-label"><i class="fa-solid fa-envelope"></i> Email</span>
+              <span class="row-value">masasamer12@gmail.com</span>
+            </div>
+            <div class="info-row">
+              <span class="row-label"><i class="fa-solid fa-graduation-cap"></i> Education</span>
+              <span class="row-value">CS @ AAUP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS — dark section ===== -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="anim-up" style="text-align:center">
+        <div class="section-label" style="justify-content:center">What I Do</div>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+        <p class="section-desc" style="margin:0 auto 48px">The tools I use daily to bring ideas to life on the web</p>
+      </div>
+      <div class="skills-list">
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-brands fa-html5"></i> HTML</div>
+          <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+          <div class="skill-pct">95%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+          <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          <div class="skill-pct">90%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-brands fa-square-js"></i> JavaScript</div>
+          <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          <div class="skill-pct">85%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-brands fa-java"></i> Java</div>
+          <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+          <div class="skill-pct">75%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</div>
+          <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+          <div class="skill-pct">80%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-solid fa-mobile-screen-button"></i> Responsive</div>
+          <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+          <div class="skill-pct">90%</div>
+        </div>
+        <div class="skill-row anim-up">
+          <div class="skill-name"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
+          <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+          <div class="skill-pct">85%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS — alternating ===== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="anim-up">
+        <div class="section-label">My Work</div>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">A selection of projects I've built to sharpen my skills and explore new ideas</p>
+      </div>
+
+      <!-- BookStore Project -->
+      <div class="project-item anim-up">
+        <div class="project-visual" style="overflow:hidden; position:relative; background:#f8f9fa; display:flex; align-items:center; justify-content:center;">
+          <img src="Img/bookstore.jpg" alt="BookStore" style="width:100%; height:100%; object-fit:contain;" />
+          <div class="hover-overlay"></div>
+        </div>
+        <div class="project-info">
+          <span class="project-category">Web App</span>
+          <h3>BookStore</h3>
+          <p class="project-desc">An online bookstore where users can browse, search, and purchase books. Features a shopping cart, user reviews, and category filtering for a seamless experience.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span>
+          </div>
+          <a href="#" class="project-link-btn">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Clinic Booking System -->
+      <div class="project-item reverse anim-up">
+        <div class="project-visual" style="overflow:hidden; position:relative; background:#f8f9fa; display:flex; align-items:center; justify-content:center;">
+          <img src="Img/booking.png" alt="Clinic Booking System" style="width:100%; height:100%; object-fit:contain;" />
+          <div class="hover-overlay"></div>
+        </div>
+        <div class="project-info">
+          <span class="project-category">Web App</span>
+          <h3>Clinic Booking System</h3>
+          <p class="project-desc">A clinic appointment booking system that lets patients schedule visits, choose doctors, and manage appointments with an admin dashboard for clinic staff.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span>
+          </div>
+          <a href="#" class="project-link-btn">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Flower Shop -->
+      <div class="project-item anim-up">
+        <div class="project-visual" style="overflow:hidden; position:relative; background:#f8f9fa; display:flex; align-items:center; justify-content:center;">
+          <img src="Img/flower.jpg" alt="Flower Shop" style="width:100%; height:100%; object-fit:cover;" />
+          <div class="hover-overlay"></div>
+        </div>
+        <div class="project-info">
+          <span class="project-category">E-Commerce</span>
+          <h3>Flower Shop</h3>
+          <p class="project-desc">A beautiful online flower shop with custom bouquet builder, delivery scheduling, and occasion-based recommendations with an elegant aesthetic.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>Responsive</span><span>UI Design</span>
+          </div>
+          <a href="#" class="project-link-btn">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- Dessert Shop -->
+      <div class="project-item reverse anim-up">
+        <div class="project-visual" style="overflow:hidden; position:relative; background:#f8f9fa; display:flex; align-items:center; justify-content:center;">
+          <img src="Img/sweet2.jpg" alt="Dessert Shop" style="width:100%; height:100%; object-fit:cover;" />
+          <div class="hover-overlay"></div>
+        </div>
+        <div class="project-info">
+          <span class="project-category">E-Commerce</span>
+          <h3>Dessert Shop</h3>
+          <p class="project-desc">A mouth-watering online dessert shop featuring a rich menu, custom order options, and an intuitive ordering flow for sweet lovers everywhere.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span>
+          </div>
+          <a href="#" class="project-link-btn">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES — numbered list ===== -->
+  <section class="certificates" id="certificates">
+    <div class="container">
+      <div class="anim-up" style="text-align:center">
+        <div class="section-label" style="justify-content:center">Achievements</div>
+        <h2 class="section-title">Certificates &amp; Courses</h2>
+        <p class="section-desc" style="margin:0 auto 48px">Continuous learning is part of my journey — here are some milestones</p>
+      </div>
+      <div class="cert-list">
+        <div class="cert-item anim-up">
+          <span class="cert-num">01</span>
+          <div class="cert-body">
+            <h3>Web Development Certificate</h3>
+            <p>Professional certificate in modern web development covering HTML, CSS, and JavaScript from an accredited learning platform.</p>
+          </div>
+        </div>
+        <div class="cert-item anim-up">
+          <span class="cert-num">02</span>
+          <div class="cert-body">
+            <h3>GitHub Professional Certificate</h3>
+            <p>Mastery of Git fundamentals, advanced workflows, and team collaboration using GitHub for version control.</p>
+          </div>
+        </div>
+        <div class="cert-item anim-up">
+          <span class="cert-num">03</span>
+          <div class="cert-body">
+            <h3>Problem Solving Certificate</h3>
+            <p>Advanced course in computational thinking and problem-solving techniques with practical coding challenges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT — split ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="anim-up">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Have a project or an idea? I'd love to hear about it. Drop me a message and I'll get back to you soon.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info anim-left">
+          <h3>Contact Information</h3>
+          <p>Feel free to reach out through any of the channels below. I typically respond within 24 hours.</p>
+          <div class="contact-channels">
+            <div class="channel-item">
+              <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="channel-text">
+                <p class="ch-label">Email</p>
+                <p class="ch-value">masasamer12@gmail.com</p>
+              </div>
+            </div>
+            <div class="channel-item">
+              <div class="channel-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="channel-text">
+                <p class="ch-label">Location</p>
+                <p class="ch-value">Jenin, Palestine</p>
+              </div>
+            </div>
+            <div class="channel-item">
+              <div class="channel-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="channel-text">
+                <p class="ch-label">University</p>
+                <p class="ch-value">Arab American University (AAUP)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form anim-right">
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Name</label>
+                <input type="text" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Your email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Subject</label>
+              <input type="text" placeholder="Message subject" />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary-solid" style="width:100%;justify-content:center">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Made with <span class="heart">♥</span> by Masa Mahmoud</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 30);
+    });
+
+    // Active link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const allNavLinks = document.querySelectorAll('.nav-links a, .mobile-menu a:not(.nav-cta)');
+    function setActive() {
+      let cur = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 140) cur = s.id;
+      });
+      allNavLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + cur);
+      });
+    }
+    window.addEventListener('scroll', setActive);
+
+    // Mobile menu
+    const toggle = document.getElementById('mobileToggle');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+    toggle.addEventListener('click', () => {
+      menu.classList.toggle('open');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('open');
+      icon.classList.add('fa-bars');
+      icon.classList.remove('fa-xmark');
+    }));
+
+    // Scroll animations
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          e.target.querySelectorAll('.skill-fill').forEach(bar => {
+            const w = bar.dataset.width;
+            if (w) bar.style.width = w + '%';
+          });
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '-40px' });
+    document.querySelectorAll('.anim-up, .anim-left, .anim-right').forEach(el => obs.observe(el));
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type=submit]');
+      const orig = btn.innerHTML;
+      btn.innerHTML = '<i class="fa-solid fa-check"></i> Sent Successfully!';
+      btn.disabled = true;
+      setTimeout(() => { btn.innerHTML = orig; btn.disabled = false; this.reset(); }, 3000);
+    });
+  </script>
+
+</body>
+</html>
